@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "payalerts",
+  "version": "1.0.0",
+  "name": "Pay Alerts",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.stream.payalerts.PayAlerts"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
